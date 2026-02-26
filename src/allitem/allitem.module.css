@@ -1,0 +1,10 @@
+.container {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    width: 800px;
+    column-gap: 10px;
+    gap: 20px;
+    margin: 10px;
+}
+
+

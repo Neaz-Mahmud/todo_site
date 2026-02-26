@@ -1,0 +1,48 @@
+.conatiner {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    width: 800px;
+    column-gap: 10px;
+}
+
+.todo .date {
+    height: 40px;
+    width: 100%;
+    font-size: 80px;
+
+}
+
+.button {
+    height: 40px;
+    width: 80px;
+    background-color: rgb(131, 190, 131);
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+input::placeholder{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* The numbers/placeholder text */
+.date::-webkit-datetime-edit-day-field,
+.date::-webkit-datetime-edit-month-field,
+.date::-webkit-datetime-edit-year-field {
+  color: blue;
+}
+
+/* The slashes between the numbers */
+.date::-webkit-datetime-edit-text {
+  color: red;
+  padding: 0 4px;
+}
+
+/* Target the little calendar icon on the right */
+.date::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+
+}
