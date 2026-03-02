@@ -14,7 +14,7 @@ function Items(props) {
                 {props.ies.todate}
             </div>
 
-            <button className={style["delete"]}>DELETE</button>
+            <button onClick={()=> props.deleteitem(props.ies.id)} className={style["delete"]}>DELETE</button>
 
 
         </>

@@ -1,31 +1,31 @@
 .conatiner {
-    display: grid;
-    grid-template-columns: 2fr 2fr 1fr;
-    width: 800px;
-    column-gap: 10px;
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  width: 800px;
+  column-gap: 10px;
 }
 
 .todo .date {
-    height: 40px;
-    width: 100%;
-    font-size: 80px;
+  height: 40px;
+  width: 100%;
+  font-size: 80px;
 
 }
 
 .button {
-    height: 40px;
-    width: 80px;
-    background-color: rgb(131, 190, 131);
-    border: none;
-    border-radius: 10px;
-    font-size: 20px;
-    font-weight: 700;
-    cursor: pointer;
+  height: 40px;
+  width: 80px;
+  background-color: rgb(131, 190, 131);
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
 }
 
-input::placeholder{
-    font-size: 15px;
-    font-weight: 600;
+input::placeholder {
+  font-size: 15px;
+  font-weight: 600;
 }
 
 /* The numbers/placeholder text */

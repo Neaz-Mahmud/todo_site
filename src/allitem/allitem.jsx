@@ -1,30 +1,7 @@
 import Items from "../item/item";
 import style from './allitem.module.css'
-function Allitem() {
+function Allitem({ alltodo ,deleteitem }) {
 
-    let alltodo = [
-
-
-        {
-            todo: "college jabo",
-            todate: "4/5/6"
-        },
-
-        {
-            todo: "college jabo",
-            todate: "4/5/6"
-        },
-
-
-        {
-            todo: "college jabo",
-            todate: "4/5/6"
-        },
-        {
-            todo: "college jabo",
-            todate: "4/5/6"
-        }
-    ]
 
     return (
         <>
@@ -34,7 +11,7 @@ function Allitem() {
                 {
 
                     alltodo.map((item, index) =>
-                        <Items key={index} ies={item} />
+                        <Items key={index} ies={item} deleteitem={deleteitem} />
                     )
 
                 }
