@@ -1,39 +1,41 @@
-import { useState } from 'react';
-import style from './additem.module.css';
+import { useContext, useState } from "react";
+import style from "./additem.module.css";
+import { Contextapi1 } from "../store/contextapi1";
 
-function Additem({ handleadd }) {
-    const [todoName, setTodoName] = useState("");
-    const [todoDate, setTodoDate] = useState("");
+function Additem() {
+  const [todoName, setTodoName] = useState("");
+  const [todoDate, setTodoDate] = useState("");
 
-    const onAddClick = () => {
-        handleadd(todoName, todoDate);
-        // Clear inputs after adding
-        setTodoName("");
-        setTodoDate("");
-    };
+  const { alltodo, handleadd, deleteitem } = useContext(Contextapi1);
 
-    return (
-        <div className={style["conatiner"]}>
-            <input
-                className={style["todo"]}
-                placeholder="Enter Your to do here"
-                type="text"
-                value={todoName}
-                onChange={(e) => setTodoName(e.target.value)}
-            />
+  const onAddClick = () => {
+    handleadd(todoName, todoDate);
+    setTodoName("");
+    setTodoDate("");
+  };
 
-            <input
-                className={style["date"]}
-                type="date"
-                value={todoDate}
-                onChange={(e) => setTodoDate(e.target.value)}
-            />
+  return (
+    <div className={style["conatiner"]}>
+      <input
+        className={style["todo"]}
+        placeholder="Enter Your to do here"
+        type="text"
+        value={todoName}
+        onChange={(e) => setTodoName(e.target.value)}
+      />
 
-            <button onClick={onAddClick} className={style["button"]}>
-                ADD
-            </button>
-        </div>
-    );
+      <input
+        className={style["date"]}
+        type="date"
+        value={todoDate}
+        onChange={(e) => setTodoDate(e.target.value)}
+      />
+
+      <button onClick={onAddClick} className={style["button"]}>
+        ADD
+      </button>
+    </div>
+  );
 }
 
 export default Additem;

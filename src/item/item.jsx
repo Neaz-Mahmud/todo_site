@@ -1,27 +1,19 @@
+import { useContext } from "react";
+import style from "./item.module.css";
+import { Contextapi1 } from "../store/contextapi1";
 
-import style from './item.module.css'
+function Items({ ies }) {
+  const { alltodo, handleadd, deleteitem } = useContext(Contextapi1);
+  return (
+    <>
+      <div className={style["todo"]}>{ies.todo}</div>
+      <div className={style["todate"]}>{ies.todate}</div>
 
-function Items(props) {
-
-    return (
-
-        <>
-
-            <div className={style["todo"]}>
-                {props.ies.todo}
-            </div>
-            <div className={style["todate"]}>
-                {props.ies.todate}
-            </div>
-
-            <button onClick={()=> props.deleteitem(props.ies.id)} className={style["delete"]}>DELETE</button>
-
-
-        </>
-    )
-
-
-
+      <button onClick={() => deleteitem(ies.id)} className={style["delete"]}>
+        DELETE
+      </button>
+    </>
+  );
 }
 
-export default Items
+export default Items;
